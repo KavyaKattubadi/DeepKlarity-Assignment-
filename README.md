@@ -18,4 +18,3 @@ Quick start (frontend):
 - set VITE_API_BASE if necessary
 - npm run dev
 
-Note: The LLM/client invocation in app/llm_quiz_generator.py is intentionally left as pseudo-code because it depends on the specific client library/version. Insert your gemini/langchain client call there and ensure GEMINI_API_KEY is set in .env.
